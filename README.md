@@ -1,2 +1,23 @@
-# alfimenkov
-Personal website of Nikita Alfimenkov
+# NIKITA ALFIMENKOV — сайт-портфолио
+
+Статический сайт на HTML, CSS и JavaScript. Подготовлен для публикации на GitHub Pages.
+
+## Публикация на GitHub Pages
+
+1. Распакуйте архив.
+2. Загрузите **все файлы и папки из архива** в корень репозитория `alfimenkov` (рядом с README.md), а не сам ZIP-архив.
+3. В GitHub откройте **Settings → Pages**.
+4. В разделе **Build and deployment** выберите **Deploy from a branch**.
+5. В Branch выберите `main`, папку `/ (root)`, затем нажмите **Save**.
+6. Подождите завершения публикации. Адрес проекта: https://alfimenkovnikita2-dev.github.io/alfimenkov/
+
+Главный файл `index.html` должен находиться непосредственно в корне репозитория.
+
+## Контакты
+
+Настройки находятся в `config.js`:
+- `telegram` — username Telegram без `@`;
+- `vkProfile` — ссылка на профиль VK;
+- `phone` — номер в международном формате.
+
+Формы подготавливают сообщение и открывают соответствующее приложение/сайт. Пользователь самостоятельно подтверждает отправку.
